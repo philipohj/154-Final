@@ -81,4 +81,4 @@ def figures_2_and_3(s, y):
     fig.savefig(FIGURES / "fig_cart.pdf", bbox_inches="tight")
     plt.close(fig)
 figures_2_and_3(s, y)
-print("4:1 figures/fig_mh_by_upsets.pdf, figures/fig_cart.pdf")
+print("4:1")

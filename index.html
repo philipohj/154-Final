@@ -8,8 +8,15 @@
   <h3>Do NFL upsets Show Up in Self-Reported Mental Health?</h3>
   <p>The mental health data is from the BFRSS from the CDC, which is an annual survey that asks respondents basic information about themselves along with the question "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good?" The NFL data comes from the open source database on github.com.</p>
   <body><h2>Selected Findings</h2></body>
-  <h3>Regular tree Methods</h3>
-  <p> </p>
-  <p>There is no substantial relationship between NFL upset losses and mental health.</p>
+  <h3>Regular Tree Methods</h3>
+  <iframe src="fig_mh_by_upsets.pdf" width="100%" height="700"></iframe>
+  <p><a href="fig_mh_by_upsets.pdf"></a></p>
+  <p>There is no substantial relationship between NFL upset losses and mental health whether that be in the sample or the placebo.</p>
+  <h3>Bayesian Tree Methods</h3>
+  <iframe src="fig_bcart_tree.pdf" width="100%" height="700"></iframe>
+  <p><a href=""fig_bcart_tree.pdf"></a></p>
+  <p>This was the best shallow tree from Bayesian CART method for over 5000 simulations. As you can see, NFL losses isn't even on the tree on its best run. BART yields similarly terrible results with upset losses accounting for only 1.6\% of BART's splits.</p>
   <h4>The link to my github is as follows: github.com/philipohj/154-Final</h4>
+  <p><a href="Math_154_Project_Final.pdf"></a></p>
+  <p>Please read the paper. It's so much better in latex.</p>
 </html>
